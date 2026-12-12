@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug NUCLEO-H753ZI",
+      "type": "stlinkgdbtarget",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "deviceName": "STM32H753ZIT6",
+      "deviceCore": "Cortex-M7",
+      "gdb": "${env:LOCALAPPDATA}/stm32cube/bundles/gnu-gdb-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gdb.exe",
+      "serverCwd": "${env:LOCALAPPDATA}/stm32cube/bundles/stlink-gdbserver/7.14.0+st.2/bin",
+      "serverExe": "ST-LINK_gdbserver.exe",
+      "serverCubeProgPath": "${env:LOCALAPPDATA}/stm32cube/bundles/programmer/2.24.0+st.1/bin",
+      "preLaunchTask": "Build STM32 Debug",
+      "runEntry": "main",
+      "imagesAndSymbols": [
+        {
+          "imageFileName": "${workspaceFolder}/build/Debug/AKH70_16_Torque_Test.elf"
+        }
+      ]
+    }
+  ]
+}
